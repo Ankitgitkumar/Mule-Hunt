@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+data/
+models/
+runs/
+dist/
+build/
+.DS_Store
+models_leaky/
+bench/
+bench_*/
+bench-scale/
